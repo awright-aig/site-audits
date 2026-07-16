@@ -1,0 +1,29 @@
+{
+  "name": "site-audits",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Automated website audits for AIG properties using Lighthouse, Pa11y, and Web Vitals.",
+  "type": "module",
+  "scripts": {
+    "audit": "node scripts/audit.mjs",
+    "audit:all": "node scripts/audit-all.mjs",
+    "audit:lighthouse": "node scripts/audit-lighthouse.mjs",
+    "audit:pa11y": "node scripts/audit-pa11y.mjs",
+    "audit:compare": "node scripts/compare.mjs",
+    "report:open": "open reports/latest/index.html 2>/dev/null || xdg-open reports/latest/index.html 2>/dev/null || echo 'open reports/latest/index.html manually'"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "lighthouse": "^12.2.1",
+    "chrome-launcher": "^1.1.2",
+    "pa11y": "^8.0.0",
+    "pa11y-reporter-json": "^1.0.0"
+  },
+  "devDependencies": {
+    "@lhci/cli": "^0.14.0"
+  },
+  "author": "AIG <ops@accurateinformationgroup.com>",
+  "license": "MIT"
+}

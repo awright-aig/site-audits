@@ -1,0 +1,33 @@
+{
+  "$schema": "./sites.schema.json",
+  "description": "Sites managed by AIG. Add a new entry here and the audit scripts will pick it up automatically.",
+  "sites": [
+    {
+      "id": "spray-liquid-green",
+      "name": "Spray Liquid Green",
+      "url": "https://sprayliquidgreen.com",
+      "type": "marketing",
+      "priority": "high",
+      "pages": [
+        "/",
+        "/about.html",
+        "/products.html",
+        "/industries.html",
+        "/why-spray-liquid-green.html",
+        "/franchising.html",
+        "/testimonials.html",
+        "/contact.html"
+      ],
+      "notes": "Primary lead-gen site. Eight pages. Static HTML/CSS/JS, no build step."
+    },
+    {
+      "id": "accurate-information-group",
+      "name": "Accurate Information Group",
+      "url": "https://accurateinformationgroup.com",
+      "type": "corporate",
+      "priority": "medium",
+      "pages": ["/"],
+      "notes": "Corporate site for AIG. Pending setup."
+    }
+  ]
+}

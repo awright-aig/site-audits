@@ -1,0 +1,34 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Lighthouse cache
+.cache/
+.lighthouseci/
+
+# Local reports (large, regenerable) — but we keep 'baseline' as the reference
+/reports/*/
+/reports/latest
+!/reports/.gitkeep
+!/reports/baseline/
+!reports/baseline/summary.json
+!reports/baseline/spray-liquid-green-home.json
+
+# Environment / secrets
+.env
+.env.local
+*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~

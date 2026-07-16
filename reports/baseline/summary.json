@@ -1,0 +1,106 @@
+[
+  {
+    "target": {
+      "url": "https://sprayliquidgreen.com/",
+      "label": "spray-liquid-green-home"
+    },
+    "scores": {
+      "performance": 61,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 92
+    },
+    "duration": "13.2"
+  },
+  {
+    "target": {
+      "url": "https://sprayliquidgreen.com/about.html",
+      "label": "spray-liquid-green--about-html"
+    },
+    "scores": {
+      "performance": 92,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100
+    },
+    "duration": "8.0"
+  },
+  {
+    "target": {
+      "url": "https://sprayliquidgreen.com/products.html",
+      "label": "spray-liquid-green--products-html"
+    },
+    "scores": {
+      "performance": 75,
+      "accessibility": 96,
+      "bestPractices": 100,
+      "seo": 100
+    },
+    "duration": "8.3"
+  },
+  {
+    "target": {
+      "url": "https://sprayliquidgreen.com/industries.html",
+      "label": "spray-liquid-green--industries-html"
+    },
+    "scores": {
+      "performance": 78,
+      "accessibility": 92,
+      "bestPractices": 100,
+      "seo": 100
+    },
+    "duration": "8.1"
+  },
+  {
+    "target": {
+      "url": "https://sprayliquidgreen.com/why-spray-liquid-green.html",
+      "label": "spray-liquid-green--why-spray-liquid-green-html"
+    },
+    "scores": {
+      "performance": 70,
+      "accessibility": 91,
+      "bestPractices": 100,
+      "seo": 92
+    },
+    "duration": "8.5"
+  },
+  {
+    "target": {
+      "url": "https://sprayliquidgreen.com/franchising.html",
+      "label": "spray-liquid-green--franchising-html"
+    },
+    "scores": {
+      "performance": 64,
+      "accessibility": 96,
+      "bestPractices": 100,
+      "seo": 100
+    },
+    "duration": "10.5"
+  },
+  {
+    "target": {
+      "url": "https://sprayliquidgreen.com/testimonials.html",
+      "label": "spray-liquid-green--testimonials-html"
+    },
+    "scores": {
+      "performance": 70,
+      "accessibility": 96,
+      "bestPractices": 100,
+      "seo": 100
+    },
+    "duration": "11.4"
+  },
+  {
+    "target": {
+      "url": "https://sprayliquidgreen.com/contact.html",
+      "label": "spray-liquid-green--contact-html"
+    },
+    "scores": {
+      "performance": 95,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100
+    },
+    "duration": "7.7"
+  }
+]
